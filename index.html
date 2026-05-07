@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Gebeta Game</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 20px;
+        font-family: Arial, sans-serif;
+        background-color: #2c3e50;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      h1 {
+        margin-bottom: 20px;
+        color: #ecf0f1;
+      }
+
+      #gameCanvas {
+        border: 3px solid #34495e;
+        border-radius: 10px;
+        background-color: #8b4513;
+        cursor: pointer;
+      }
+
+      #gameInfo {
+        margin-top: 20px;
+        text-align: center;
+      }
+
+      #currentPlayer {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      #gameStatus {
+        font-size: 18px;
+        margin-bottom: 15px;
+      }
+
+      #scoreBoard {
+        font-size: 18px;
+        margin-bottom: 15px;
+      }
+
+      button {
+        padding: 10px 20px;
+        font-size: 16px;
+        background-color: #3498db;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 5px;
+      }
+
+      button:hover {
+        background-color: #2980b9;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Digital Gebeta Game</h1>
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+
+    <div id="gameInfo">
+      <div id="currentPlayer">Player 1's Turn</div>
+      <div id="gameStatus">Select a pit from your row to make a move</div>
+      <div id="scoreBoard">Player 1 Captured: 0   |   Player 2 Captured: 0</div>
+      <button onclick="game.resetGame()">New Game</button>
+    </div>
+
+    <script src="gebeta.js"></script>
+  </body>
+</html>
